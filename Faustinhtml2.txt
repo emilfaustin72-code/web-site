@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profil - Emil Faustin</title>
+
+<link rel="stylesheet" href="profil.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Profil de l'étudiant</h1>
+
+<a href="index.html" class="retour">← Retour à l'accueil</a>
+
+</header>
+
+<section class="profil">
+
+<!-- 🔴 CHANGER ICI : Photo -->
+<img src="images/faustin.jpg" alt="Photo">
+
+<h2>Emil Faustin Gbilimou</h2>
+
+<h3>Développement Logiciel & Sécurité Informatique</h3>
+
+<div class="infos">
+
+<p><strong>Université :</strong> Université Gamal Abdel Nasser de Conakry</p>
+
+<p><strong>Niveau :</strong> Licence 1</p>
+
+<p><strong>Nationalité :</strong> Guinéenne</p>
+
+<p><strong>Email :</strong> emilfausting@gmail.com</p>
+
+<p><strong>Téléphone :</strong> +224 613 706 939</p>
+
+<p><strong>Ville :</strong> Conakry</p>
+
+</div>
+
+<h2>Documents</h2>
+
+<div class="documents">
+
+<!-- 🔴 CHANGER ICI : Les liens des PDF -->
+
+<a href="documents/faustin_cv.pdf" target="_blank">
+📄 Voir mon CV
+</a>
+
+<a href="documents/faustin_certificat.pdf" target="_blank">
+📜 Voir mon Certificat
+</a>
+
+<a href="documents/faustin_carte.pdf" target="_blank">
+🪪 Voir ma Carte scolaire
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Student Profile
+
+</footer>
+
+</body>
+
+</html>
